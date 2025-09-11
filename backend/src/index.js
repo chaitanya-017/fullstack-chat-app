@@ -18,7 +18,7 @@ app.use(express.json());
 app.use(cookieParser());
 
 app.use(cors({
-    origin:"http://localhost:5173",
+    origin:"https://fullstack-chat-app-8khn.vercel.app",
     credentials:true,
 })
 );
@@ -35,6 +35,6 @@ if(process.env.NODE_ENV==="production"){
 }
 
 server.listen(PORT,()=>{
-    console.log("server is running on port:" +PORT);
+    console.log("server is running on port:", PORT);
     connectDB()
 })
